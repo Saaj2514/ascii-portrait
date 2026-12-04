@@ -91,27 +91,61 @@ canvas {
   transform: translateY(-1px);
 }
 
-.controls {
+.controls-wrapper {
   position: fixed;
-  top: 16px;
-  right: 16px;
-  z-index: 10;
-  background: rgba(15, 15, 20, 0.78);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  padding: 12px 14px;
-  border-radius: 10px;
-  backdrop-filter: blur(10px);
+  top: 14px;
+  right: 14px;
+  z-index: 15;
   display: flex;
   flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.menu-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(15, 15, 20, 0.82);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.menu-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.panel-drawer {
+  display: none;
+  flex-direction: column;
   gap: 10px;
-  width: 200px;
+  width: 205px;
+  max-height: calc(100vh - 76px);
+  overflow-y: auto;
+  background: rgba(15, 15, 20, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  padding: 12px 14px;
+  border-radius: 10px;
+  backdrop-filter: blur(12px);
   color: #d6d6dc;
   font-size: 12px;
 }
 
+.controls-wrapper.open .panel-drawer {
+  display: flex;
+}
+
 .upload-btn {
   text-align: center;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.12);
   color: #fff;
   border: 1px solid rgba(255, 255, 255, 0.22);
   padding: 7px 10px;

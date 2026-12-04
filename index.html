@@ -15,44 +15,50 @@
     </div>
   </div>
 
-  <div class="controls" id="controlsPanel">
-    <label for="upload" class="upload-btn">+ Upload Photos</label>
-    <input type="file" id="upload" accept="image/*" multiple hidden />
+  <div class="controls-wrapper" id="controlsPanel">
+    <button type="button" id="menuToggle" class="menu-btn" aria-label="Toggle controls" aria-expanded="false">
+      &#8942;
+    </button>
 
-    <div class="nav-row" id="navRow" style="display: none;">
-      <button type="button" id="prevBtn" class="nav-btn">◀ Prev</button>
-      <span id="photoCounter">1 / 1</span>
-      <button type="button" id="nextBtn" class="nav-btn">Next ▶</button>
-    </div>
+    <div class="panel-drawer" id="panelDrawer">
+      <label for="upload" class="upload-btn">+ Upload Photos</label>
+      <input type="file" id="upload" accept="image/*" multiple hidden />
 
-    <div class="slider-group">
-      <label>Interaction Style</label>
-      <select id="hoverMode">
-        <option value="jiggle" selected>Elastic Jiggle</option>
-        <option value="repel">Magnetic Repel</option>
-        <option value="glitch">Glitch Scramble</option>
-        <option value="wave">Click Shockwave</option>
-      </select>
-    </div>
+      <div class="nav-row" id="navRow" style="display: none;">
+        <button type="button" id="prevBtn" class="nav-btn">&#9664; Prev</button>
+        <span id="photoCounter">1 / 1</span>
+        <button type="button" id="nextBtn" class="nav-btn">Next &#9654;</button>
+      </div>
 
-    <div class="slider-group">
-      <label>Detail <span id="val-size">5px</span></label>
-      <input type="range" id="cellSize" min="4" max="10" step="1" value="5" />
-    </div>
+      <div class="slider-group">
+        <label>Interaction Style</label>
+        <select id="hoverMode">
+          <option value="jiggle" selected>Elastic Jiggle</option>
+          <option value="repel">Magnetic Repel</option>
+          <option value="glitch">Glitch Scramble</option>
+          <option value="wave">Click Shockwave</option>
+        </select>
+      </div>
 
-    <div class="slider-group">
-      <label>Contrast <span id="val-contrast">1.35</span></label>
-      <input type="range" id="contrast" min="0.8" max="2.2" step="0.05" value="1.35" />
-    </div>
+      <div class="slider-group">
+        <label>Detail <span id="val-size">5px</span></label>
+        <input type="range" id="cellSize" min="4" max="10" step="1" value="5" />
+      </div>
 
-    <div class="slider-group">
-      <label>Brightness <span id="val-bright">1.15</span></label>
-      <input type="range" id="brightness" min="0.7" max="1.8" step="0.05" value="1.15" />
-    </div>
+      <div class="slider-group">
+        <label>Contrast <span id="val-contrast">1.35</span></label>
+        <input type="range" id="contrast" min="0.8" max="2.2" step="0.05" value="1.35" />
+      </div>
 
-    <div class="slider-group">
-      <label>Photo Glow <span id="val-underlay">12%</span></label>
-      <input type="range" id="underlay" min="0" max="0.4" step="0.02" value="0.12" />
+      <div class="slider-group">
+        <label>Brightness <span id="val-bright">1.15</span></label>
+        <input type="range" id="brightness" min="0.7" max="1.8" step="0.05" value="1.15" />
+      </div>
+
+      <div class="slider-group">
+        <label>Photo Glow <span id="val-underlay">12%</span></label>
+        <input type="range" id="underlay" min="0" max="0.4" step="0.02" value="0.12" />
+      </div>
     </div>
   </div>
 

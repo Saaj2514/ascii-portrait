@@ -1,3 +1,23 @@
+const controlsPanel = document.getElementById("controlsPanel");
+const menuToggle = document.getElementById("menuToggle");
+
+function setMenuOpen(open) {
+  controlsPanel.classList.toggle("open", open);
+  menuToggle.setAttribute("aria-expanded", String(open));
+}
+
+menuToggle.addEventListener("click", (e) => {
+  e.stopPropagation();
+  setMenuOpen(!controlsPanel.classList.contains("open"));
+});
+
+// Close the 3-dots menu when tapping outside the panel
+document.addEventListener("click", (e) => {
+  if (!controlsPanel.contains(e.target)) {
+    setMenuOpen(false);
+  }
+});
+
 const canvas = document.getElementById("asciiCanvas");
 const ctx = canvas.getContext("2d");
 const dropPrompt = document.getElementById("dropPrompt");
